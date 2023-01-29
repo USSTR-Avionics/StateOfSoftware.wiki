@@ -218,21 +218,22 @@ src/sensor_bmi088.cpp:43: [low:style] The function 'get_bmi088_gyro_z' is never 
 
 src/sensor_bmi088.cpp:8: [low:style] The function 'init_bmi088' is never used. [unusedFunction]
 
+
 ========================= [PASSED] Took 869.03 seconds =========================
 
-Component                 HIGH    MEDIUM    LOW
------------------------  ------  --------  -----
-lib/Adafruit_BMP280/src    0        0        7
-lib/Adafruit_BusIO/src     0        2        1
-lib/Adafruit_Sensor/src    0        1        0
-lib/RadioHead/src          0        0       13
-lib/SD/src                 0        1       29
-lib/Watchdog_t4/src        0        1        5
-src                        2        7       38
-
-Total                      2        12      93
-
-Environment    Tool      Status    Duration
--------------  --------  --------  ------------
-teensy41       cppcheck  PASSED    00:14:29.028
-========================= 1 succeeded in 00:14:29.028 =========================
+Component                 HIGH    MEDIUM    LOW  
+-----------------------  ------  --------  -----  
+lib/Adafruit_BMP280/src    0        0        7  
+lib/Adafruit_BusIO/src     0        2        1  
+lib/Adafruit_Sensor/src    0        1        0  
+lib/RadioHead/src          0        0       13  
+lib/SD/src                 0        1       29  
+lib/Watchdog_t4/src        0        1        5  
+src                        2        7       38  
+  
+Total                      2        12      93  
+  
+Environment    Tool      Status    Duration  
+-------------  --------  --------  ------------  
+teensy41       cppcheck  PASSED    00:14:29.028  
+========================= 1 succeeded in 00:14:29.028 =========================  
