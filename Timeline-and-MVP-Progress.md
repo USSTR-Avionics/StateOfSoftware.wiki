@@ -1,5 +1,6 @@
 # Modular Rocket
 - [ ] I2C slave emulator
+- [ ] radio telecomm
 
 # Mini Rocket
 - [ ] fram IO
