@@ -4,12 +4,12 @@
 
 # Mini Rocket
 - [ ] fram IO
-- [ ] state transition
-- [ ] recovery state
+- [x] ~state transition~
+- [x] ~recovery state~
 - [ ] parachute deploy (with altitude redundancy)
 - [ ] led and buzzer code
-- [ ] kx134
-- [ ] bmp280
+- [x] ~kx134~
+- [x] ~bmp280~
 - [ ] thermocouple code
 
 # Model Rocket
