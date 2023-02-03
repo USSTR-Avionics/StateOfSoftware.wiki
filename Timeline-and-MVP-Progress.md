@@ -14,5 +14,5 @@
 
 # Model Rocket
 
-- [ ] basic state transition
+- [x] ~basic state transition~
 - [ ] tvc?!
