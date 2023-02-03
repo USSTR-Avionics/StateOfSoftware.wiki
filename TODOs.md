@@ -1,1 +1,3 @@
-*cricket noises*
+- [ ] impl thermocouple code
+- [ ] impl fram logging
+- [ ] impl radio code
