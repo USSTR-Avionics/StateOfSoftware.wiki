@@ -1,3 +1,3 @@
-- [ ] impl thermocouple code
-- [ ] impl fram logging
-- [ ] impl radio code
+- [ ] test fram logging
+- [ ] integrate radio code
+    - [ ] test radio code
