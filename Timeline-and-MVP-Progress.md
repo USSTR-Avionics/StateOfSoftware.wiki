@@ -8,7 +8,7 @@
 - [ ] fram IO
 - [x] ~state transition~
 - [x] ~recovery state~
-- [ ] parachute deploy (with altitude redundancy)
+- [ ] parachute deploy ~(with altitude redundancy)~
 - [x] led and buzzer code
 - [x] ~kx134~
 - [x] ~bmp280~
