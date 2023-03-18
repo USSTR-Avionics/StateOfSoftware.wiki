@@ -1,3 +1,4 @@
-- [ ] test fram logging
-- [ ] integrate radio code
+- [x] test fram logging
+    - [ ] does not read proper values
+- [x] integrate radio code
     - [ ] test radio code
