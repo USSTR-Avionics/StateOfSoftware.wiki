@@ -1,16 +1,18 @@
 # Modular Rocket
-- [ ] I2C slave emulator
-- [ ] radio telecomm
+- [ ] I2C slave emulator (Delisle)
+- [ ] radio telecom
+- [ ] RCEE (Esterhazy)
+- [ ] RTOS (Rosthern)
 
 # Mini Rocket
 - [ ] fram IO
 - [x] ~state transition~
 - [x] ~recovery state~
 - [ ] parachute deploy (with altitude redundancy)
-- [ ] led and buzzer code
+- [x] led and buzzer code
 - [x] ~kx134~
 - [x] ~bmp280~
-- [ ] thermocouple code
+- [x] thermocouple code
 
 # Model Rocket
 
